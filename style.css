@@ -1,0 +1,67 @@
+body {
+    background-color: brown;
+}
+
+.box1 {
+    padding: 20px 20px 18px 20px;
+}
+
+.box2 {
+    text-align: center;
+    background-color: aqua;
+    color: white;
+}
+
+.box3 {
+    background-color: bisque;
+    padding: 0px 0px 15px 0px;
+}
+
+.box4 {
+  background-color: white;
+  width: 331px;
+  border-radius: 10px;
+  border: 1px solid black;
+  align-items: center;
+  text-align: center;
+  padding: 0px 0px 14px 0px;
+  
+}
+
+button {
+    background-color: black;
+    color: white;
+    width: 94px;
+    height: 28px;
+    font-size: 9px;
+    border-radius: 50px;
+    border: 0px;
+}
+
+.box5 {
+  background-color: white;
+  width: 331px;
+  border-radius: 10px;
+  border: 1px solid black;
+  align-items: center;
+  text-align: center;
+  padding: 0px 0px 14px 0px;
+}
+
+.img2 {
+    width: 185px;
+}
+
+.img3 {
+    width: 160px;
+}
+
+.box6 {
+      background-color: white;
+  width: 331px;
+  border-radius: 10px;
+  border: 1px solid black;
+  align-items: center;
+  text-align: center;
+  padding: 15px 0px 14px 0px;
+}
